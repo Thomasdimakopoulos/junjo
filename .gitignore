@@ -180,5 +180,6 @@ src/junjo/telemetry/junjo_server/proto_gen/**.*
 .DS_Store
 .gitleaks/**
 graphviz_out
-config.bat
 node_modules
+
+config.bat
