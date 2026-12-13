@@ -95,4 +95,6 @@ async def main():
 
 if __name__ == "__main__":
     import asyncio
+import utils.transport
+import utils.session
     asyncio.run(main())
